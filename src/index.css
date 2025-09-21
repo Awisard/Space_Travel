@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+.slick-dots li button:before {
+  font-size: 14px !important;
+  color: white !important;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #38bdf8 !important; 
+}
