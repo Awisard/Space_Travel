@@ -60,7 +60,7 @@ export default function People() {
   };
 
   return (
-    <div className="relative lg:w-screen lg:h-auto px-6">
+    <div className="relative lg:w-screen lg:h-auto px-6 min-h-screen min-w-screen">
       <Slider {...settings}>
         <Crew
           title="Commander"

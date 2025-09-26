@@ -15,24 +15,25 @@ export default function Home() {
     const [showPlanets, setShowPlanets] = useState(false);
     return(
         <>
-            <div className="bg-[url('/bg_small.jpg')] bg-cover bg-center min-h-screen">
-                <div className="flex flex-col justify-center items-center text-white ">
-                <h1 className="text-2xl m-3">So you want to Travel</h1>
-                <h2 className="text-3xl m-3 font-bold">Space</h2>
-                <p className="text-center m-3 ">Let's face it; if you want to go to space, you might as well genuinely go to outer space and not hover kind of on the edge of it. well sit back, and relax because we'll give youa truly out of this world exprience!</p>
+            <div className="bg-[url('/bg_small.jpg')] bg-cover bg-center min-h-screen w-full">
+                <div className="flex flex-col justify-center items-center text-white px-4">
+                <h1 className="text-2xl m-3 font-barlow">So you want to Travel</h1>
+                <h2 className="text-3xl m-3 font-bellefair font-bold">Space</h2>
+                <p className="text-justify m-3 font-barlow">Let's face it; if you want to go to space, you might as well genuinely go to outer space and not hover kind of on the edge of it. well sit back, and relax because we'll give youa truly out of this world exprience!</p>
             </div>
             <div className="flex justify-center items-center m-6 p-2">
                     <button
                         onClick={() => setShowPlanets(!showPlanets)}
-                        className="bg-white rounded-full flex items-center justify-center w-32 h-32 text-black font-bold shadow-lg hover:scale-110 transition-transform"
+                        className="bg-white font-bellefair rounded-full flex items-center justify-center w-32 h-32 text-black font-bold shadow-lg hover:scale-110 transition-transform"
                     >
                         {showPlanets ? "Hide" : "Explore"}
                     </button>
             </div>
             {showPlanets && (
                     <>
-            <h2 className="font-bold text-white text-center">🌌 The Solar System is our cosmic neighborhood, a collection of planets orbiting the Sun, each at vastly different distances from Earth. These distances are not constant (because both Earth and the other planets are in motion), so what we usually refer to are <bold>average distances</bold> in kilometers. They provide a sense of scale for just how immense space really is.</h2> 
-            <div className="md:grid md:grid-cols-2 lg:grid lg:grid-cols-3 lg:justify-items-center lg:items-center ">
+
+            <h2 className="font-bold text-white text-justify font-barlow p-4">🌌 The Solar System is our cosmic neighborhood, a collection of planets orbiting the Sun, each at vastly different distances from Earth. These distances are not constant (because both Earth and the other planets are in motion), so what we usually refer to are <bold>average distances</bold> in kilometers. They provide a sense of scale for just how immense space really is.</h2> 
+            <div className="md:grid md:grid-cols-2 lg:grid lg:grid-cols-3 lg:justify-items-center lg:items-center flex flex-col justify-center items-center min-h-screen w-full p-3">
                 
                 <Section
                         name="Sun"

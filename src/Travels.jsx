@@ -44,9 +44,9 @@ export default function Travels() {
   const selected = DESTINATIONS.find((d) => d.id === selectedId);
   return (
     <div className="bg-[url('/Destination_bg.jpg')] bg-cover min-h-screen">
-      <div className="flex justify-center gap-4 my-4">
-        <h1 className="text-gray-400 mt-4">01</h1>
-        <h1 className="text-gray-200 text-l mt-4">PICK YOUR DESTINATION</h1>
+      <div className="flex justify-center gap-4 my-4 font-bellefair">
+        <h1 className="text-gray-400 mt-4 font-barlow">01</h1>
+        <h1 className="text-gray-200 text-l mt-4 font-barlow">PICK YOUR DESTINATION</h1>
       </div>
 
       <nav className="flex justify-center items-center">
